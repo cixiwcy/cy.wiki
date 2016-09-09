@@ -1,4 +1,4 @@
 # Welcome to the cy wiki!
-## gulp
+## [gulp](gulp)
 ## bower
 
