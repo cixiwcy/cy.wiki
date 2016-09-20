@@ -1,1 +1,1 @@
-###[Math扩张](math)
+###[Math扩展](math)
