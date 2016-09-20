@@ -3,6 +3,6 @@
 ## bower
 ##[angular directive demo](directive)
 
-##ES6
-*[Math扩展](math)
+##ES6[Math扩展](math)
+
 
