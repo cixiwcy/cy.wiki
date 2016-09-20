@@ -4,5 +4,5 @@
 ##[angular directive demo](directive)
 
 ##ES6
-[Math扩展](math)
+*[Math扩展](math)
 
